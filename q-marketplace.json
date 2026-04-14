@@ -1,0 +1,16 @@
+{
+  "version": "1",
+  "kind": "visman",
+  "id": "solar-system-scene",
+  "name": "Solar System Scene",
+  "description": "Standalone Solar System scene package for the VisMan marketplace migration batch.",
+  "entry": "scene.yaml",
+  "tags": [
+    "scene",
+    "solar",
+    "system"
+  ],
+  "sources": [
+    "scene.yaml"
+  ]
+}
